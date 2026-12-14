@@ -1,0 +1,10 @@
+transformers
+datasets
+scikit-learn
+matplotlib
+seaborn
+pandas
+numpy
+torch
+gradio
+notebook
